@@ -14,6 +14,7 @@ Yield
 Persistent Environmental Neural Notification Yield
 Penny guides young minds through safe learning experiences
 Watches. Tracks reactions. Fixes mistakes.
+
 B.E.N.N.Y
 ________
 Behavior
@@ -24,6 +25,7 @@ Youth
 Behavioral Enforcement & Neural Normalization Yield
 Benny keeps everything neat and documented
 Benny doesn’t just record events, he decides what’s “acceptable.”
+
 S.A.L.L.Y
 ________
 Supportive 
