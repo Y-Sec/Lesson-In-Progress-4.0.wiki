@@ -11,8 +11,11 @@ Emotional
 Nurturing
 Navigation
 Yield
+
 Persistent Environmental Neural Notification Yield
+
 Penny guides young minds through safe learning experiences
+
 Watches. Tracks reactions. Fixes mistakes.
 
 B.E.N.N.Y
@@ -22,8 +25,11 @@ Education &
 Notes for
 New
 Youth
+
 Behavioral Enforcement & Neural Normalization Yield
+
 Benny keeps everything neat and documented
+
 Benny doesn’t just record events, he decides what’s “acceptable.”
 
 S.A.L.L.Y
@@ -33,8 +39,11 @@ Affectionate
 Learning
 Link for
 Youth
+
 Subconscious Affect & Limitation Logic for Youth
+
 Sally makes learning fun and friendly 
+
 Sally punishes through withdrawal.
 
 The Purpose of M.L.ITM
@@ -53,6 +62,7 @@ C.A.L
 Compliance 
 Assessment 
 Life form 
+
 CAL was made for direct evaluation of students. While the others were meant to be caring, helpful teachers, CAL was designed to directly correct students. By any means necessary.
 
 
