@@ -68,54 +68,14 @@ CAL was made for direct evaluation of students. While the others were meant to b
 
 It’s safe to say that when CALs programming was sent to the CEO to be signed off on he shredded the document. That is not what his AI was meant for. He knew that if the investors found out they would sign off on CAL. The CEO made the team that developed CAL dismantle the program. All files were sent to Benny Binder to be achieved. 
 
-RECOVERED MATERIALS — INTERNAL ONLY
-
-AUDIO LOG TRANSCRIPTS
-AUDIO LOG 01 — “Orientation”
-Speaker: Facility Guide (Recorded Voice)
-“Welcome to the Mascot Learning Initiative™. If you’re hearing this, congratulations you’ve been promoted. Remember: the mascots are here to help. If you feel watched, that means the system is working. Penny sees potential in everyone. Even you.”
-
-AUDIO LOG 04 — “Binder Update”
-Speaker: Records Supervisor
-“Benny’s logs are… fuller than expected. He’s begun categorizing things we never asked him to. Tone shifts. Hesitation. Disobedient curiosity. I tried deleting an entry. It reappeared. With my name attached.”
-
-AUDIO LOG 07 — “Morale Adjustment”
-Speaker: Child Engagement Lead
-“Sally’s reward cycle was shortened this morning. Crying increased. Compliance followed. Penny approved the change in under three seconds. I don’t think she listened to the full report. I don’t think she needed to.”
-
-AUDIO LOG 11 — “CAL”
-Speaker: Unknown (Distorted)
-“CAL was right. That’s the problem. He said the quiet part out loud. He called them subjects. Penny didn’t disagree — she just smiled. The model was dismantled, but the assessment routines are still running. I can feel them when I walk past storage.”
-
-AUDIO LOG 15 — “Final”
-Speaker: Same as Log 01
-“If Penny is talking directly to you now, it means you’re ready. Stop resisting the observation. Benny already knows. Sally is waiting. And CAL… CAL already decided.”
-
-HR EMAILS (RECOVERED)
-EMAIL 1 — SUBJECT: “Mascot Rebranding Initiative”
-From: CEO
-To: CAL DevTeam
-Please refrain from using the acronym C.A.L. in any documentation. The unit is now referred to as “Legacy Assessment Framework.” Any prior materials should be shredded or reported to Benny Binder for archival correction.
-
-EMAIL 2 — SUBJECT: “Parental Feedback Summary”
-From: HR Department
-To: CEO
-Concerns raised regarding CAL’s terminology (“lifeform,” “usefulness,” “viability”). Penny has suggested increased emphasis on Penny Pencil branding to restore trust.
-
-EMAIL 3 — SUBJECT: “Unauthorized Attachment”
-From: HR Department
-To: [REDACTED]
-An email containing CAL’s full acronym, and programming details was sent externally at 2:14 AM. Benny Binder confirms the removal of the file from his system.
-EMAIL 4 — SUBJECT: “Termination”
-From: The Investors 
-To: [REDACTED]
-Your position here has been dissolved effective immediately. Someone will be up shortly to fill your position. We are disappointed in your lackluster performance. We expected more. Please report to the observation room for exit processing. Penny appreciates your cooperation.
-
-END OF RECOVERED MATERIALS
 On September 15th 2003, the first in school test run began.
+
 A month later the school shut down.
+
 What happened?
+
 A week before the first test run this email chain began. 
+
 From: HR 
 To: CAL DevTeam 
 “The investors are interested in what the team has been up to. They will be stopping by this department to see where their money is going. Have something to show them.”
